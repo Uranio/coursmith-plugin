@@ -63,6 +63,8 @@ Ask, in one message, for anything the user has not already given:
   (university).
 - **Visibility**: `public` (listed in the catalog, the default) or `private` (shared only through a link the user
   controls from the dashboard).
+- **Podcast voice**: `female` (the default) or `male`. Every step of a published course is recorded once with this
+  voice for the podcast mode; set it as `meta.voice` in `course.json`. French has only a female voice.
 - Optional: desired length (default about 30 minutes), prerequisites, things to include or avoid.
 - **Their own material**, if any (PDF, DOCX, XLSX, CSV, TXT, MD), and whether to **keep their content** as written or
   **improve it**. Then follow the `source-material` guide.
