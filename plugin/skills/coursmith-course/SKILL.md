@@ -100,6 +100,8 @@ you discuss in literature and philosophy, and cite only books, articles and site
   1. `npx --yes coursmith@latest image search "<what it shows>" --json` (English keywords work best);
   2. download the `previewUrl` of the promising results and look at them: never add a photo you have not seen;
   3. `npx --yes coursmith@latest image add "<ref>" --dir <folder> --id <asset-id> --alt "<what it shows and why>" --json`.
+- **The user's own photos** are welcome: declare them with `ownWork: true`, only when the user says they took them. An
+  image from the web without an open license cannot be used.
 - **Sound clips** (`audio` blocks) work the same way: `audio search`, listen, `audio add`.
 - **Videos** (`video` blocks) are for the Coursmith editorial account only, for now: `video check <youtube link>`
   (official channel of the rights holder only) or `video search` (free-licence files). See `video` in the block catalog.
